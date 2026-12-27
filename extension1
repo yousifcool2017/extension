@@ -1,0 +1,360 @@
+class BetterMathExtension {
+  getInfo() {
+    return {
+      id: "betterMathAll",
+      name: "Better Math+",
+      color1: "#2E4F3A
+
+",
+      blocks: [
+
+        // -------------------------
+        // BASIC ARITHMETIC
+        // -------------------------
+        {
+          opcode: "factorial",
+          blockType: "reporter",
+          text: "factorial of [n]",
+          arguments: { n: { type: "number", defaultValue: 5 } }
+        },
+        {
+          opcode: "abs",
+          blockType: "reporter",
+          text: "absolute value of [x]",
+          arguments: { x: { type: "number", defaultValue: -10 } }
+        },
+
+        // -------------------------
+        // ALGEBRA
+        // -------------------------
+        {
+          opcode: "quadratic",
+          blockType: "reporter",
+          text: "solve quadratic a:[a] b:[b] c:[c]",
+          arguments: {
+            a: { type: "number", defaultValue: 1 },
+            b: { type: "number", defaultValue: -3 },
+            c: { type: "number", defaultValue: 2 }
+          }
+        },
+
+        // -------------------------
+        // TRIGONOMETRY
+        // -------------------------
+        {
+          opcode: "sin",
+          blockType: "reporter",
+          text: "sin([x])",
+          arguments: { x: { type: "number", defaultValue: 0 } }
+        },
+        {
+          opcode: "cos",
+          blockType: "reporter",
+          text: "cos([x])",
+          arguments: { x: { type: "number", defaultValue: 0 } }
+        },
+        {
+          opcode: "tan",
+          blockType: "reporter",
+          text: "tan([x])",
+          arguments: { x: { type: "number", defaultValue: 0 } }
+        },
+        {
+          opcode: "sec",
+          blockType: "reporter",
+          text: "sec([x])",
+          arguments: { x: { type: "number", defaultValue: 0 } }
+        },
+        {
+          opcode: "csc",
+          blockType: "reporter",
+          text: "csc([x])",
+          arguments: { x: { type: "number", defaultValue: 0 } }
+        },
+        {
+          opcode: "cot",
+          blockType: "reporter",
+          text: "cot([x])",
+          arguments: { x: { type: "number", defaultValue: 0 } }
+        },
+
+        // -------------------------
+        // HYPERBOLIC
+        // -------------------------
+        {
+          opcode: "sinh",
+          blockType: "reporter",
+          text: "sinh([x])",
+          arguments: { x: { type: "number", defaultValue: 1 } }
+        },
+        {
+          opcode: "cosh",
+          blockType: "reporter",
+          text: "cosh([x])",
+          arguments: { x: { type: "number", defaultValue: 1 } }
+        },
+        {
+          opcode: "tanh",
+          blockType: "reporter",
+          text: "tanh([x])",
+          arguments: { x: { type: "number", defaultValue: 1 } }
+        },
+
+        // -------------------------
+        // LOGARITHMS
+        // -------------------------
+        {
+          opcode: "ln",
+          blockType: "reporter",
+          text: "ln([x])",
+          arguments: { x: { type: "number", defaultValue: 10 } }
+        },
+        {
+          opcode: "log10",
+          blockType: "reporter",
+          text: "log10([x])",
+          arguments: { x: { type: "number", defaultValue: 100 } }
+        },
+
+        // -------------------------
+        // STATISTICS
+        // -------------------------
+        {
+          opcode: "mean",
+          blockType: "reporter",
+          text: "mean of list [list]",
+          arguments: { list: { type: "string", defaultValue: "1,2,3,4,5" } }
+        },
+        {
+          opcode: "median",
+          blockType: "reporter",
+          text: "median of list [list]",
+          arguments: { list: { type: "string", defaultValue: "1,2,3,4,5" } }
+        },
+        {
+          opcode: "mode",
+          blockType: "reporter",
+          text: "mode of list [list]",
+          arguments: { list: { type: "string", defaultValue: "1,2,2,3,4" } }
+        },
+
+        // -------------------------
+        // NUMBER THEORY
+        // -------------------------
+        {
+          opcode: "isPrime",
+          blockType: "reporter",
+          text: "is [n] prime?",
+          arguments: { n: { type: "number", defaultValue: 7 } }
+        },
+        {
+          opcode: "gcd",
+          blockType: "reporter",
+          text: "gcd of [a] and [b]",
+          arguments: {
+            a: { type: "number", defaultValue: 12 },
+            b: { type: "number", defaultValue: 18 }
+          }
+        },
+        {
+          opcode: "lcm",
+          blockType: "reporter",
+          text: "lcm of [a] and [b]",
+          arguments: {
+            a: { type: "number", defaultValue: 12 },
+            b: { type: "number", defaultValue: 18 }
+          }
+        },
+
+        // -------------------------
+        // VECTORS
+        // -------------------------
+        {
+          opcode: "dot",
+          blockType: "reporter",
+          text: "dot([a],[b])",
+          arguments: {
+            a: { type: "string", defaultValue: "1,2,3" },
+            b: { type: "string", defaultValue: "4,5,6" }
+          }
+        },
+        {
+          opcode: "cross",
+          blockType: "reporter",
+          text: "cross([a],[b])",
+          arguments: {
+            a: { type: "string", defaultValue: "1,2,3" },
+            b: { type: "string", defaultValue: "4,5,6" }
+          }
+        },
+
+        // -------------------------
+        // CALCULUS (NUMERICAL)
+        // -------------------------
+        {
+          opcode: "derivative",
+          blockType: "reporter",
+          text: "derivative of f(x)=[expr] at x=[x]",
+          arguments: {
+            expr: { type: "string", defaultValue: "x*x" },
+            x: { type: "number", defaultValue: 2 }
+          }
+        },
+        {
+          opcode: "integral",
+          blockType: "reporter",
+          text: "integral of f(x)=[expr] from [a] to [b]",
+          arguments: {
+            expr: { type: "string", defaultValue: "x*x" },
+            a: { type: "number", defaultValue: 0 },
+            b: { type: "number", defaultValue: 3 }
+          }
+        },
+
+        // -------------------------
+        // COMPLEX NUMBERS
+        // -------------------------
+        {
+          opcode: "complexAdd",
+          blockType: "reporter",
+          text: "complex add ([a]+i[b]) + ([c]+i[d])",
+          arguments: {
+            a: { type: "number", defaultValue: 1 },
+            b: { type: "number", defaultValue: 2 },
+            c: { type: "number", defaultValue: 3 },
+            d: { type: "number", defaultValue: 4 }
+          }
+        },
+        {
+          opcode: "complexMul",
+          blockType: "reporter",
+          text: "complex multiply ([a]+i[b]) × ([c]+i[d])",
+          arguments: {
+            a: { type: "number", defaultValue: 1 },
+            b: { type: "number", defaultValue: 2 },
+            c: { type: "number", defaultValue: 3 },
+            d: { type: "number", defaultValue: 4 }
+          }
+        }
+      ]
+    };
+  }
+
+  // -------------------------
+  // IMPLEMENTATION
+  // -------------------------
+
+  factorial({ n }) {
+    let r = 1;
+    for (let i = 2; i <= n; i++) r *= i;
+    return r;
+  }
+
+  abs({ x }) { return Math.abs(x); }
+
+  quadratic({ a, b, c }) {
+    const d = b*b - 4*a*c;
+    if (d < 0) return "No real roots";
+    const r1 = (-b + Math.sqrt(d)) / (2*a);
+    const r2 = (-b - Math.sqrt(d)) / (2*a);
+    return `${r1}, ${r2}`;
+  }
+
+  sin({ x }) { return Math.sin(x); }
+  cos({ x }) { return Math.cos(x); }
+  tan({ x }) { return Math.tan(x); }
+  sec({ x }) { return 1 / Math.cos(x); }
+  csc({ x }) { return 1 / Math.sin(x); }
+  cot({ x }) { return 1 / Math.tan(x); }
+
+  sinh({ x }) { return Math.sinh(x); }
+  cosh({ x }) { return Math.cosh(x); }
+  tanh({ x }) { return Math.tanh(x); }
+
+  ln({ x }) { return Math.log(x); }
+  log10({ x }) { return Math.log10(x); }
+
+  parseList(str) {
+    return str.split(",").map(Number);
+  }
+
+  mean({ list }) {
+    const arr = this.parseList(list);
+    return arr.reduce((a,b)=>a+b,0) / arr.length;
+  }
+
+  median({ list }) {
+    const arr = this.parseList(list).sort((a,b)=>a-b);
+    const mid = Math.floor(arr.length/2);
+    return arr.length % 2 ? arr[mid] : (arr[mid-1]+arr[mid])/2;
+  }
+
+  mode({ list }) {
+    const arr = this.parseList(list);
+    const freq = {};
+    arr.forEach(v => freq[v] = (freq[v]||0)+1);
+    let max = 0, mode = null;
+    for (const k in freq) {
+      if (freq[k] > max) { max = freq[k]; mode = k; }
+    }
+    return Number(mode);
+  }
+
+  isPrime({ n }) {
+    if (n < 2) return false;
+    for (let i = 2; i*i <= n; i++)
+      if (n % i === 0) return false;
+    return true;
+  }
+
+  gcd({ a, b }) {
+    while (b !== 0) [a, b] = [b, a % b];
+    return a;
+  }
+
+  lcm({ a, b }) {
+    return (a * b) / this.gcd({ a, b });
+  }
+
+  dot({ a, b }) {
+    const A = this.parseList(a);
+    const B = this.parseList(b);
+    return A.reduce((sum, v, i) => sum + v * B[i], 0);
+  }
+
+  cross({ a, b }) {
+    const A = this.parseList(a);
+    const B = this.parseList(b);
+    const x = A[1]*B[2] - A[2]*B[1];
+    const y = A[2]*B[0] - A[0]*B[2];
+    const z = A[0]*B[1] - A[1]*B[0];
+    return `${x}, ${y}, ${z}`;
+  }
+
+  derivative({ expr, x }) {
+    const f = (t) => eval(expr.replace(/x/g, t));
+    const h = 0.00001;
+    return (f(x+h) - f(x-h)) / (2*h);
+  }
+
+  integral({ expr, a, b }) {
+    const f = (t) => eval(expr.replace(/x/g, t));
+    const steps = 10000;
+    const dx = (b - a) / steps;
+    let sum = 0;
+    for (let i = 0; i < steps; i++) {
+      sum += f(a + i*dx) * dx;
+    }
+    return sum;
+  }
+
+  complexAdd({ a, b, c, d }) {
+    return `${a+c} + i${b+d}`;
+  }
+
+  complexMul({ a, b, c, d }) {
+    const real = a*c - b*d;
+    const imag = a*d + b*c;
+    return `${real} + i${imag}`;
+  }
+}
